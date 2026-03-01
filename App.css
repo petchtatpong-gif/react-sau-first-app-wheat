@@ -1,0 +1,93 @@
+/* App.css — SAU Welcome Page */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 32px 20px 40px;
+  text-align: center;
+  color: #000000;
+}
+
+/* มหาวิทยาลัยเอเชียตะวันออกเฉียงใต้ — bold blue large */
+.university-name {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #0000cc;
+  line-height: 1.35;
+  margin-bottom: 20px;
+}
+
+/* ยินดีต้อนรับสู่ SAU */
+.welcome-text {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+/* divider lines */
+.divider {
+  border: none;
+  border-top: 1px solid #999999;
+  margin: 20px 0;
+}
+
+/* รหัส: */
+.student-id {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 16px;
+}
+
+/* ชื่อนักศึกษา */
+.student-name {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 16px;
+}
+
+/* แอป React ตัวแรกของฉัน */
+.app-title {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 16px;
+}
+
+/* Lorem ipsum description */
+.description {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #000000;
+  line-height: 1.6;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+/* วิศวกรรมคอมพิวเตอร์ (SE) */
+.major {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #000000;
+  margin-top: 4px;
+}
